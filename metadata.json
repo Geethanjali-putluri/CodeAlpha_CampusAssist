@@ -1,0 +1,6 @@
+{
+  "name": "CampusAssist AI",
+  "description": "Your intelligent campus companion — an interactive EdTech assistant combining an in-browser TF-IDF NLP engine, client-side document RAG, and hybrid Gemini AI support across English and Telugu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
